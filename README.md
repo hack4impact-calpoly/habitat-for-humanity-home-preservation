@@ -20,7 +20,9 @@ Learn more about the [Home Preservation program](https://habitatslo.org/homepres
 
 ### Initial project scope
 
-The first demo is planned around a short homeowner inquiry and confirmation, a direct link to Habitat's full application once its destination is confirmed, and a reliable way for staff to receive and follow up on inquiries. The experience should work on mobile and keep phone and staff-assisted help visible. Many applicants are expected to prefer phone support.
+The first demo is planned around a short homeowner inquiry and confirmation, a direct link to Habitat's full application once its destination is confirmed, and a handoff to one staff-owned destination. The experience should work on mobile and keep phone and staff-assisted help visible. Many applicants are expected to prefer phone support.
+
+The demo will use synthetic inquiries. The team will confirm the staff-owned destination with Habitat before implementing the handoff.
 
 Applicant status updates are a possible next step. Document uploads, automated status changes, and contractor features are later considerations, not commitments for the initial release. The application destination, staff access, case-matching process, public eligibility and reopening language, document storage, and post-launch ownership still need to be agreed with Habitat. The portal does not replace Habitat's separate ReStore donation workflow.
 

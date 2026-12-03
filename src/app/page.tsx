@@ -1,10 +1,7 @@
-import Navbar from "@/components/Navbar";
-
 export default function Home() {
   return (
     <main>
-      <Navbar />
-      <h1>Home</h1>
+      <h1>Home Preservation</h1>
     </main>
   );
 }

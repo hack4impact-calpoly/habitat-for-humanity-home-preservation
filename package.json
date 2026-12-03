@@ -9,14 +9,12 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "format": "prettier --write .",
-    "test": "echo 'Install vitest (or another unit test suite) to use this command.'",
     "prepare": "husky"
   },
   "engines": {
     "node": "24.x"
   },
   "dependencies": {
-    "mongoose": "^9.11.4",
     "next": "16.4.5",
     "react": "19.3.0",
     "react-dom": "19.3.0"
