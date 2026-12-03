@@ -1,32 +1,39 @@
-# name of non-profit
+# Habitat for Humanity SLO County — Home Preservation
 
-{One sentence description of the project}
+A web application in development to make it easier for San Luis Obispo County homeowners to inquire about Habitat's Home Preservation program and for staff to follow up.
 
 ## Table of Contents
 
 - [Overview](#overview)
   - [Purpose](#purpose)
+  - [Initial project scope](#initial-project-scope)
   - [Team](#team)
-- [Getting Started And Contributing](#getting-started-and-contributing)
+- [Getting Started and Contributing](#getting-started-and-contributing)
 
 ## Overview
 
 ### Purpose
 
-{Short paragraph description of the non-profit mission and the purpose of this project. Who will this project help, why is it necessary. Impact of the project.}
+Habitat for Humanity San Luis Obispo County's Home Preservation program helps low-income owner-occupants remain safely in their homes through critical repairs, accessibility modifications, exterior improvements, and home maintenance education. This project is being developed with Habitat and Cal Poly Hack4Impact to improve the inquiry and follow-up experience for homeowners and staff.
+
+Learn more about the [Home Preservation program](https://habitatslo.org/homepreservation/).
+
+### Initial project scope
+
+The first demo is planned around a short homeowner inquiry and confirmation, a direct link to Habitat's full application once its destination is confirmed, and a reliable way for staff to receive and follow up on inquiries. The experience should work on mobile and keep phone and staff-assisted help visible. Many applicants are expected to prefer phone support.
+
+Applicant status updates are a possible next step. Document uploads, automated status changes, and contractor features are later considerations, not commitments for the initial release. The application destination, staff access, case-matching process, public eligibility and reopening language, document storage, and post-launch ownership still need to be agreed with Habitat. The portal does not replace Habitat's separate ReStore donation workflow.
 
 ### Team
 
-The {non-profit name} team consists of {#} Cal Poly students. Over the course of about 9 months, we worked as a team to deploy this web application. The team members are listed below:
+The project team includes Cal Poly students working with Habitat for Humanity SLO County:
 
-- [First Last](https://www.linkedin.com/) - Project Manager
-- [First Last](https://www.linkedin.com/) - Designer
-- [First Last](https://www.linkedin.com/) - Tech Lead
-- [First Last](https://www.linkedin.com/) - Tech Lead
-- [First Last](https://www.linkedin.com/) - Software Developer
+- **Co-tech leads:** Brian Li, Caleb So
+- **Project manager:** Derek Chan
+- **Design:** Meher Anklesaria (lead), Aaron Caratay, Kylie Jade Chao
+- **Development:** Vedika Chaudhari, Arnav Chilakala, Srinithi Doddapaneni, Aditi Harish, Ethan Ma, Naman Manglani, Corey Moore, Abhay Sanilnath, Vivaan Sinha,
 
-## Getting Started And Contributing
+## Getting Started and Contributing
 
-Visit [getting-started.md](docs/getting-started.md) on info for how to set up this repo.
-
-Visit [contributing.md](docs/contributing.md) on info for how to contribute to this repo.
+- See [getting-started.md](docs/getting-started.md) for local setup and development commands.
+- See [contributing.md](docs/contributing.md) for the contribution workflow.
