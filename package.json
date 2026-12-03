@@ -2,6 +2,16 @@
   "name": "habitat-for-humanity-home-preservation",
   "version": "0.1.0",
   "private": true,
+  "prettier": {
+    "printWidth": 120
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,mjs,cjs}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{css,md,json}": "prettier --write"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

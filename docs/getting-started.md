@@ -18,7 +18,7 @@ The starter runs locally and builds without environment variables or secrets. Wh
 | `npm run start`                | Serves the production build locally.                                |
 | `npm audit --audit-level=high` | Checks dependencies and fails for high or critical vulnerabilities. |
 
-The pre-commit hook lints and formats staged files. VS Code settings and extension recommendations are included.
+The pre-commit hook lints and formats staged files. Prettier and lint-staged settings are in `package.json`. VS Code settings and extension recommendations are included.
 
 ## Project structure
 

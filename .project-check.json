@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "requiredCategories": ["lint", "build"],
+  "checks": [
+    {"id": "lint", "category": "lint", "argv": ["npm", "run", "lint"], "timeoutSeconds": 120},
+    {"id": "build", "category": "build", "argv": ["npm", "run", "build"], "timeoutSeconds": 180}
+  ]
+}
