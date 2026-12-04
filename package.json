@@ -17,6 +17,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "check:mcp": "node scripts/check-mcp-config.mjs",
     "lint:fix": "eslint --fix",
     "format": "prettier --write .",
     "prepare": "husky"

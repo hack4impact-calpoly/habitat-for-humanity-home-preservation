@@ -28,6 +28,9 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Check MCP configurations
+        run: npm run check:mcp
+
       - name: Check dependency vulnerabilities
         run: npm audit --audit-level=high
 
