@@ -11,6 +11,7 @@
 
 - For setup, development commands, and code placement, read [Getting started](docs/getting-started.md).
 - For branch and review conventions, read [Contributing](docs/contributing.md). Use the [PR template](.github/pull_request_template.md) when drafting a pull request.
+- For an assigned GitHub issue, follow the [issue-to-PR guide](docs/issue-to-pr.md). Its starter prompt works with assistants that need the workflow provided directly.
 
 ## Verification and handoff
 
