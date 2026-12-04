@@ -29,3 +29,5 @@ The pre-commit hook lints and formats staged files. Prettier and lint-staged set
 - [`.github`](../.github) contains CI and issue and pull request templates.
 
 See [Contributing](contributing.md) for the branch and review workflow.
+
+For optional agent tooling, see the [MCP standard and pilot](mcp-standard.md).
